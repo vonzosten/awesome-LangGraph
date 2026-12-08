@@ -1030,6 +1030,7 @@ Browse the full template catalog here:
 
 | Project | Description | GitHub Stars |
 |---|---|---|
+| [AaronG18/langgraph-harness](https://github.com/AaronG18/langgraph-harness) | Per-node Markdown HARNESS for LangGraph: rule coverage, stage ledgers, bounded repair gates and an audit CLI for measurable SKILL/RULE compliance | ![GitHub stars](https://img.shields.io/github/stars/AaronG18/langgraph-harness?style=social) |
 | [akamai/patchdiff-ai](https://github.com/akamai/patchdiff-ai) | AI-powered patch diff analysis tool for automated code change review and security analysis | ![GitHub stars](https://img.shields.io/github/stars/akamai/patchdiff-ai?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/akamai/patchdiff-ai) |
 | [sanjeed5/ai-conversation-simulator](https://github.com/sanjeed5/ai-conversation-simulator) | Simulated conversations to test assistants; LangSmith integration | ![GitHub stars](https://img.shields.io/github/stars/sanjeed5/ai-conversation-simulator?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/sanjeed5/ai-conversation-simulator) |
 | [DiTo97/deepagents-backends](https://github.com/DiTo97/deepagents-backends) | Backend services and infrastructure for deploying and managing Deep Agents applications | ![GitHub stars](https://img.shields.io/github/stars/DiTo97/deepagents-backends?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/DiTo97/deepagents-backends) |
