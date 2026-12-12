@@ -574,6 +574,7 @@ Browse the full template catalog here:
 
 - **Python**: [Browse providers](https://docs.langchain.com/oss/python/integrations/document_loaders)
 - **JavaScript**: [Browse providers](https://docs.langchain.com/oss/javascript/integrations/document_loaders)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 24.57M+ structured CSV datasets across 140+ families via REST API and MCP.
 
 </details>
 
