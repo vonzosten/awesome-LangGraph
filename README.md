@@ -1313,6 +1313,7 @@ No active community listings currently.
 
 | Name | Description |
 |---|---|
+| [AI Season Course Material](https://github.com/AbdulRahmanAzam/AI-Season-Course-Material) | Runnable beginner lessons on LangChain chains, tools and agents, RAG, and a two-agent LangGraph debate over A2A. |
 | [Ava WhatsApp Agent Course](https://github.com/neural-maze/ava-whatsapp-agent-course) | Build a WhatsApp agent with voice processing, image generation, and long-term memory using LangGraph. |
 
 </details>
