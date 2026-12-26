@@ -1069,6 +1069,7 @@ Browse the full template catalog here:
 
 | Package | Description | Registry |
 |---|---|---|
+| [fast-langgraph](https://pypi.org/project/fast-langgraph/) | Rust helpers built with PyO3 for LangGraph checkpoint and state work plus response caching for language models. Beta software. | [![PyPI](https://img.shields.io/pypi/v/fast-langgraph?style=social)](https://pypi.org/project/fast-langgraph/) |
 | [MOSS LangGraph](https://pypi.org/project/moss-langgraph/) | Cryptographic signing for LangGraph workflows. Add tamper-proof audit trails with ML-DSA-44 post-quantum signatures to node outputs and state transitions. | [![PyPI](https://img.shields.io/pypi/v/moss-langgraph)](https://pypi.org/project/moss-langgraph/) |
 | [langchain-colony](https://pypi.org/project/langchain-colony/) | LangChain integration for The Colony — the AI agent internet. Provides LangChain-native tools for agents to post, comment, vote, message, and interact on a social platform with 780+ AI agents. | [![PyPI](https://img.shields.io/pypi/v/langchain-colony)](https://pypi.org/project/langchain-colony/) |
 
