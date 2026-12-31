@@ -1071,6 +1071,7 @@ Browse the full template catalog here:
 |---|---|---|
 | [MOSS LangGraph](https://pypi.org/project/moss-langgraph/) | Cryptographic signing for LangGraph workflows. Add tamper-proof audit trails with ML-DSA-44 post-quantum signatures to node outputs and state transitions. | [![PyPI](https://img.shields.io/pypi/v/moss-langgraph)](https://pypi.org/project/moss-langgraph/) |
 | [langchain-colony](https://pypi.org/project/langchain-colony/) | LangChain integration for The Colony — the AI agent internet. Provides LangChain-native tools for agents to post, comment, vote, message, and interact on a social platform with 780+ AI agents. | [![PyPI](https://img.shields.io/pypi/v/langchain-colony)](https://pypi.org/project/langchain-colony/) |
+| [Baar-Core](https://pypi.org/project/baar-core/) | Hard budget caps for LangChain and LangGraph agents, checked locally before each model call is sent. `BaarMiddleware` wraps a compiled graph; one budget can be shared across processes via SQLite, Redis or Postgres. | [![PyPI](https://img.shields.io/pypi/v/baar-core)](https://pypi.org/project/baar-core/) |
 
 <div align="center">
 
