@@ -962,6 +962,7 @@ Browse the full template catalog here:
 | Project | Description | GitHub Stars |
 |---------|-------------|--------------|
 | [eosho/ARMA](https://github.com/eosho/ARMA) | Azure Resource Management Assistant with multi-agent architecture for resource provisioning and ARM template validation | ![GitHub stars](https://img.shields.io/github/stars/eosho/ARMA?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/eosho/ARMA) |
+| [DanielChernov7/langchain-nocthost](https://github.com/DanielChernov7/langchain-nocthost) | LangChain tool for querying public NoctHost NVIDIA GPU configurations and hourly USD prices by city | ![GitHub stars](https://img.shields.io/github/stars/DanielChernov7/langchain-nocthost?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/DanielChernov7/langchain-nocthost) |
 
 <div align="center">
 
