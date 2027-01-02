@@ -1135,6 +1135,7 @@ No active community listings currently.
 
 | Project | Description | GitHub Stars |
 |---|---|---|
+| [ontogr/agentic-graphrag](https://github.com/ontogr/agentic-graphrag) | Context graphs that connect enterprise knowledge, conversation history, and decision traces | ![GitHub stars](https://img.shields.io/github/stars/ontogr/agentic-graphrag?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/ontogr/agentic-graphrag) |
 | [GiovanniPasq/agentic-rag-for-dummies](https://github.com/GiovanniPasq/agentic-rag-for-dummies) | A modular Agentic RAG built with LangGraph — learn Retrieval-Augmented Generation Agents in minutes | ![GitHub stars](https://img.shields.io/github/stars/GiovanniPasq/agentic-rag-for-dummies?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/GiovanniPasq/agentic-rag-for-dummies) |
 | [Goodnight77/Just-RAG](https://github.com/Goodnight77/Just-RAG) | Agentic RAG with LangGraph + Qdrant | ![GitHub stars](https://img.shields.io/github/stars/Goodnight77/Just-RAG?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/Goodnight77/Just-RAG) |
 | [IlyaRice/RAG-Challenge-2](https://github.com/IlyaRice/RAG-Challenge-2) | RAG with custom PDF parsing, parent retrieval, and reranking | ![GitHub stars](https://img.shields.io/github/stars/IlyaRice/RAG-Challenge-2?style=social)<br>![Last commit](https://img.shields.io/github/last-commit/IlyaRice/RAG-Challenge-2) |
